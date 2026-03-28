@@ -1,0 +1,37 @@
+body {
+    margin: 0;
+    overflow: hidden; /* સ્ક્રોલબાર કાઢી નાખવા માટે */
+    background: black;
+    color: white;
+    font-family: 'Arial', sans-serif;
+}
+
+/* 3D કેનવાસને આખી સ્ક્રીન પર ફિટ કરવા માટે */
+#bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+/* લખાણને બરાબર વચ્ચે લાવવા માટે */
+main {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    width: 100%;
+    pointer-events: none; /* લખાણ પર ક્લિક ન થાય તે માટે */
+}
+
+.title {
+    font-size: 60px;
+    margin: 0;
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+}
+
+.subtitle {
+    font-size: 20px;
+    opacity: 0.8;
+}
